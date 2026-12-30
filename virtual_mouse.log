@@ -1,0 +1,685 @@
+2026-11-28 22:10:44,901 | INFO | UI: Start camera requested
+2026-11-28 22:10:44,916 | INFO | Starting VisionWorker
+2026-11-28 22:10:47,887 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-11-28 22:10:47,911 | INFO | VisionWorker running
+2026-11-28 22:10:49,850 | INFO | Action: DRAG START
+2026-11-28 22:10:50,057 | INFO | Action: DRAG END
+2026-11-28 22:10:56,697 | INFO | Action: DRAG START
+2026-11-28 22:10:56,793 | INFO | Action: DRAG END
+2026-11-28 22:11:12,782 | INFO | Action: LEFT CLICK
+2026-11-28 22:11:22,422 | INFO | UI: Stop camera requested
+2026-11-28 22:11:22,996 | INFO | VisionWorker stopped and resources released
+2026-11-28 22:11:24,649 | INFO | UI: Start camera requested
+2026-11-28 22:11:24,659 | INFO | Starting VisionWorker
+2026-11-28 22:11:27,399 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-11-28 22:11:27,406 | INFO | VisionWorker running
+2026-11-28 22:11:28,227 | INFO | UI: Stop camera requested
+2026-11-28 22:11:28,700 | INFO | VisionWorker stopped and resources released
+2026-11-28 22:11:29,136 | INFO | UI: Application closing
+2026-11-30 21:56:05,332 | INFO | UI: Application closing
+2026-11-30 21:58:20,297 | INFO | UI: Start camera requested
+2026-11-30 21:58:20,300 | INFO | Starting VisionWorker
+2026-11-30 21:58:23,398 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-11-30 21:58:23,424 | INFO | VisionWorker running
+2026-11-30 21:58:23,988 | INFO | Action: RIGHT CLICK
+2026-11-30 21:58:24,080 | INFO | Action: DRAG START
+2026-11-30 21:58:24,481 | INFO | Action: DRAG END
+2026-11-30 21:58:27,825 | INFO | Action: RIGHT CLICK
+2026-11-30 21:58:27,920 | INFO | Action: DRAG START
+2026-11-30 21:58:28,384 | INFO | Action: DRAG END
+2026-11-30 21:58:33,414 | INFO | UI: Stop camera requested
+2026-11-30 21:58:33,882 | INFO | VisionWorker stopped and resources released
+2026-11-30 21:58:35,491 | INFO | UI: Application closing
+2026-11-30 22:00:44,805 | INFO | UI: Start camera requested
+2026-11-30 22:00:44,807 | INFO | Starting VisionWorker
+2026-11-30 22:00:46,551 | INFO | UI: Stop camera requested
+2026-11-30 22:00:47,694 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-11-30 22:00:47,703 | INFO | VisionWorker running
+2026-11-30 22:00:48,137 | INFO | VisionWorker stopped and resources released
+2026-11-30 22:00:52,906 | INFO | UI: Application closing
+2026-12-03 21:10:19,254 | INFO | UI: Start camera requested
+2026-12-03 21:10:19,257 | INFO | Starting VisionWorker
+2026-12-03 21:10:22,496 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-03 21:10:22,519 | INFO | VisionWorker running
+2026-12-03 21:10:25,694 | INFO | Action: RIGHT CLICK
+2026-12-03 21:10:25,913 | INFO | Action: LEFT CLICK
+2026-12-03 21:10:29,466 | INFO | Action: LEFT CLICK
+2026-12-03 21:10:33,472 | INFO | Action: LEFT CLICK
+2026-12-03 21:10:35,050 | INFO | Action: LEFT CLICK
+2026-12-03 21:10:35,450 | INFO | Action: LEFT CLICK
+2026-12-03 21:10:36,601 | INFO | Action: RIGHT CLICK
+2026-12-03 21:10:37,564 | INFO | Action: LEFT CLICK
+2026-12-03 21:10:38,681 | INFO | Action: DRAG START
+2026-12-03 21:10:38,780 | INFO | Action: DRAG END
+2026-12-03 21:10:39,273 | INFO | Action: LEFT CLICK
+2026-12-03 21:10:40,493 | INFO | Action: DOUBLE CLICK
+2026-12-03 21:10:41,309 | INFO | Action: DOUBLE CLICK
+2026-12-03 21:10:41,932 | INFO | Action: DOUBLE CLICK
+2026-12-03 21:10:42,621 | INFO | Action: DOUBLE CLICK
+2026-12-03 21:10:43,243 | INFO | Action: DOUBLE CLICK
+2026-12-03 21:10:43,868 | INFO | Action: DOUBLE CLICK
+2026-12-03 21:10:44,540 | INFO | Action: DOUBLE CLICK
+2026-12-03 21:10:45,465 | INFO | Action: RIGHT CLICK
+2026-12-03 21:10:45,690 | INFO | Action: LEFT CLICK
+2026-12-03 21:10:48,890 | INFO | Action: DRAG START
+2026-12-03 21:10:49,050 | INFO | Action: DRAG END
+2026-12-03 21:10:49,307 | INFO | Action: RIGHT CLICK
+2026-12-03 21:10:49,769 | INFO | Action: DRAG START
+2026-12-03 21:10:49,866 | INFO | Action: DRAG END
+2026-12-03 21:10:51,289 | INFO | Action: RIGHT CLICK
+2026-12-03 21:10:51,514 | INFO | Action: LEFT CLICK
+2026-12-03 21:10:51,977 | INFO | Action: LEFT CLICK
+2026-12-03 21:10:56,187 | INFO | Action: RIGHT CLICK
+2026-12-03 21:10:56,428 | INFO | Action: LEFT CLICK
+2026-12-03 21:10:57,835 | INFO | Action: RIGHT CLICK
+2026-12-03 21:10:58,141 | INFO | Action: DOUBLE CLICK
+2026-12-03 21:10:59,054 | INFO | Action: DOUBLE CLICK
+2026-12-03 21:10:59,225 | INFO | Action: RIGHT CLICK
+2026-12-03 21:10:59,885 | INFO | Action: DOUBLE CLICK
+2026-12-03 21:11:00,377 | INFO | Action: RIGHT CLICK
+2026-12-03 21:11:00,636 | INFO | Action: DOUBLE CLICK
+2026-12-03 21:11:01,259 | INFO | Action: DOUBLE CLICK
+2026-12-03 21:11:01,410 | INFO | Action: RIGHT CLICK
+2026-12-03 21:11:04,621 | INFO | UI: Stop camera requested
+2026-12-03 21:11:05,091 | INFO | VisionWorker stopped and resources released
+2026-12-03 21:11:06,736 | INFO | UI: Application closing
+2026-12-03 21:11:45,120 | INFO | UI: Start camera requested
+2026-12-03 21:11:45,122 | INFO | Starting VisionWorker
+2026-12-03 21:11:48,060 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-03 21:11:48,070 | INFO | VisionWorker running
+2026-12-03 21:12:28,286 | INFO | Action: RIGHT CLICK
+2026-12-03 21:12:28,766 | INFO | Action: LEFT CLICK
+2026-12-03 21:12:43,498 | INFO | UI: Stop camera requested
+2026-12-03 21:12:43,949 | INFO | VisionWorker stopped and resources released
+2026-12-03 21:15:04,915 | INFO | UI: Application closing
+2026-12-03 21:15:21,399 | INFO | UI: Start camera requested
+2026-12-03 21:15:21,401 | INFO | Starting VisionWorker
+2026-12-03 21:15:24,482 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-03 21:15:24,502 | INFO | VisionWorker running
+2026-12-03 21:15:44,180 | INFO | UI: Application closing
+2026-12-03 21:15:44,639 | INFO | VisionWorker stopped and resources released
+2026-12-03 21:16:29,483 | INFO | UI: Start camera requested
+2026-12-03 21:16:29,485 | INFO | Starting VisionWorker
+2026-12-03 21:16:32,355 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-03 21:16:32,364 | INFO | VisionWorker running
+2026-12-03 21:16:39,518 | INFO | UI: Stop camera requested
+2026-12-03 21:16:39,980 | INFO | VisionWorker stopped and resources released
+2026-12-03 21:16:58,124 | INFO | UI: Start camera requested
+2026-12-03 21:16:58,126 | INFO | Starting VisionWorker
+2026-12-03 21:17:01,019 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-03 21:17:01,028 | INFO | VisionWorker running
+2026-12-03 21:17:03,077 | INFO | UI: Stop camera requested
+2026-12-03 21:17:03,550 | INFO | VisionWorker stopped and resources released
+2026-12-03 21:17:04,207 | INFO | UI: Application closing
+2026-12-03 21:17:12,449 | INFO | UI: Start camera requested
+2026-12-03 21:17:12,451 | INFO | Starting VisionWorker
+2026-12-03 21:17:15,198 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-03 21:17:15,207 | INFO | VisionWorker running
+2026-12-03 21:17:19,439 | INFO | UI: Stop camera requested
+2026-12-03 21:17:20,015 | INFO | VisionWorker stopped and resources released
+2026-12-03 21:17:20,647 | INFO | UI: Application closing
+2026-12-03 21:25:15,529 | INFO | UI: Start camera requested
+2026-12-03 21:25:15,531 | INFO | Starting VisionWorker
+2026-12-03 21:25:18,882 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-03 21:25:18,897 | INFO | VisionWorker running
+2026-12-03 21:25:19,078 | ERROR | VisionWorker error: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+Traceback (most recent call last):
+  File "d:\virtual_mouse_gui\vision_worker.py", line 84, in run
+    rgb = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+cv2.error: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2026-12-03 21:25:19,106 | ERROR | UI error dialog: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2026-12-03 21:25:19,567 | INFO | VisionWorker stopped and resources released
+2026-12-03 21:26:51,631 | INFO | UI: Start camera requested
+2026-12-03 21:26:51,634 | INFO | Starting VisionWorker
+2026-12-03 21:26:54,544 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-03 21:26:54,555 | INFO | VisionWorker running
+2026-12-03 21:26:57,712 | INFO | Action: LEFT CLICK
+2026-12-03 21:27:10,753 | INFO | Action: RIGHT CLICK
+2026-12-03 21:27:14,218 | INFO | Action: RIGHT CLICK
+2026-12-03 21:27:15,101 | INFO | Action: RIGHT CLICK
+2026-12-03 21:27:15,995 | INFO | Action: RIGHT CLICK
+2026-12-03 21:27:16,846 | INFO | Action: RIGHT CLICK
+2026-12-03 21:27:18,859 | INFO | Action: DRAG START
+2026-12-03 21:27:19,020 | INFO | Action: DRAG END
+2026-12-03 21:27:25,996 | INFO | Action: DRAG START
+2026-12-03 21:27:26,362 | INFO | Action: DRAG END
+2026-12-03 21:27:26,859 | INFO | Action: DRAG START
+2026-12-03 21:27:26,986 | INFO | Action: DRAG END
+2026-12-03 21:27:27,644 | INFO | Action: DRAG START
+2026-12-03 21:27:35,261 | INFO | Action: DRAG START
+2026-12-03 21:27:36,141 | INFO | Action: DRAG END
+2026-12-03 21:27:36,876 | INFO | Action: RIGHT CLICK
+2026-12-03 21:27:36,972 | INFO | Action: DRAG START
+2026-12-03 21:27:39,307 | INFO | Action: DRAG END
+2026-12-03 21:27:39,675 | INFO | Action: DRAG START
+2026-12-03 21:27:40,093 | INFO | Action: DRAG END
+2026-12-03 21:27:40,332 | INFO | Action: DRAG START
+2026-12-03 21:27:42,106 | INFO | Action: DRAG END
+2026-12-03 21:27:42,108 | INFO | Action: RIGHT CLICK
+2026-12-03 21:27:42,764 | INFO | Action: LEFT CLICK
+2026-12-03 21:27:42,797 | INFO | Action: RIGHT CLICK
+2026-12-03 21:27:43,916 | INFO | Action: LEFT CLICK
+2026-12-03 21:27:45,004 | INFO | Action: RIGHT CLICK
+2026-12-03 21:27:46,654 | INFO | Action: LEFT CLICK
+2026-12-03 21:27:47,053 | INFO | Action: RIGHT CLICK
+2026-12-03 21:27:47,148 | INFO | Action: DRAG START
+2026-12-03 21:27:49,089 | INFO | Action: RIGHT CLICK
+2026-12-03 21:27:49,184 | INFO | Action: DRAG START
+2026-12-03 21:27:49,454 | INFO | Action: DRAG END
+2026-12-03 21:27:50,077 | INFO | Action: DRAG START
+2026-12-03 21:27:50,175 | INFO | Action: DRAG END
+2026-12-03 21:27:50,177 | INFO | Action: RIGHT CLICK
+2026-12-03 21:27:53,835 | INFO | UI: Stop camera requested
+2026-12-03 21:27:54,314 | INFO | VisionWorker stopped and resources released
+2026-12-03 21:27:55,718 | INFO | UI: Application closing
+2026-12-03 21:29:48,477 | INFO | UI: Start camera requested
+2026-12-03 21:29:48,481 | INFO | Starting VisionWorker
+2026-12-03 21:29:51,590 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-03 21:29:51,612 | INFO | VisionWorker running
+2026-12-03 21:29:55,893 | INFO | Action: LEFT CLICK
+2026-12-03 21:29:56,706 | INFO | Action: RIGHT CLICK
+2026-12-03 21:29:56,769 | INFO | Action: LEFT CLICK
+2026-12-03 21:29:56,801 | INFO | Action: DRAG START
+2026-12-03 21:29:56,896 | INFO | Action: DRAG END
+2026-12-03 21:29:58,512 | INFO | Action: LEFT CLICK
+2026-12-03 21:29:58,880 | INFO | Action: RIGHT CLICK
+2026-12-03 21:30:00,257 | INFO | Action: DRAG START
+2026-12-03 21:30:01,185 | INFO | Action: DRAG END
+2026-12-03 21:30:01,187 | INFO | Action: RIGHT CLICK
+2026-12-03 21:30:01,905 | INFO | Action: DRAG START
+2026-12-03 21:30:02,273 | INFO | Action: DRAG END
+2026-12-03 21:30:03,457 | INFO | Action: RIGHT CLICK
+2026-12-03 21:30:03,747 | INFO | Action: DOUBLE CLICK
+2026-12-03 21:30:04,610 | INFO | Action: LEFT CLICK
+2026-12-03 21:30:05,104 | INFO | Action: RIGHT CLICK
+2026-12-03 21:30:13,331 | INFO | UI: Stop camera requested
+2026-12-03 21:30:13,791 | INFO | VisionWorker stopped and resources released
+2026-12-03 21:30:16,804 | INFO | UI: Application closing
+2026-12-03 21:30:44,696 | INFO | UI: Start camera requested
+2026-12-03 21:30:44,699 | INFO | Starting VisionWorker
+2026-12-03 21:30:47,604 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-03 21:30:47,615 | INFO | VisionWorker running
+2026-12-03 21:30:56,954 | INFO | UI: Stop camera requested
+2026-12-03 21:30:57,419 | INFO | VisionWorker stopped and resources released
+2026-12-03 21:30:58,323 | INFO | UI: Application closing
+2026-12-03 21:31:21,686 | INFO | UI: Start camera requested
+2026-12-03 21:31:21,688 | INFO | Starting VisionWorker
+2026-12-03 21:31:24,504 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-03 21:31:24,514 | INFO | VisionWorker running
+2026-12-03 21:31:27,735 | INFO | Action: DRAG START
+2026-12-03 21:31:27,859 | INFO | Action: DRAG END
+2026-12-03 21:31:27,860 | INFO | Action: RIGHT CLICK
+2026-12-03 21:31:28,948 | INFO | Action: DRAG START
+2026-12-03 21:31:29,172 | INFO | Action: DRAG END
+2026-12-03 21:31:29,173 | INFO | Action: RIGHT CLICK
+2026-12-03 21:31:29,411 | INFO | Action: DRAG START
+2026-12-03 21:31:29,667 | INFO | Action: DRAG END
+2026-12-03 21:31:29,859 | INFO | Action: DRAG START
+2026-12-03 21:31:29,987 | INFO | Action: DRAG END
+2026-12-03 21:31:29,989 | INFO | Action: RIGHT CLICK
+2026-12-03 21:31:30,242 | INFO | Action: DRAG START
+2026-12-03 21:31:30,483 | INFO | Action: DRAG END
+2026-12-03 21:31:35,450 | INFO | Action: RIGHT CLICK
+2026-12-03 21:31:36,469 | INFO | Action: RIGHT CLICK
+2026-12-03 21:31:36,707 | INFO | Action: LEFT CLICK
+2026-12-03 21:31:37,187 | INFO | Action: DRAG START
+2026-12-03 21:31:37,557 | INFO | Action: DRAG END
+2026-12-03 21:31:38,249 | INFO | Action: RIGHT CLICK
+2026-12-03 21:31:38,278 | INFO | Action: LEFT CLICK
+2026-12-03 21:31:38,547 | INFO | Action: DRAG START
+2026-12-03 21:31:38,707 | INFO | Action: DRAG END
+2026-12-03 21:31:39,301 | INFO | Action: RIGHT CLICK
+2026-12-03 21:31:39,827 | INFO | Action: LEFT CLICK
+2026-12-03 21:31:39,892 | INFO | Action: DRAG START
+2026-12-03 21:31:40,019 | INFO | Action: DRAG END
+2026-12-03 21:31:40,355 | INFO | Action: DRAG START
+2026-12-03 21:31:40,724 | INFO | Action: DRAG END
+2026-12-03 21:31:40,982 | INFO | Action: DRAG START
+2026-12-03 21:31:41,076 | INFO | Action: DRAG END
+2026-12-03 21:31:41,172 | INFO | Action: DRAG START
+2026-12-03 21:31:41,379 | INFO | Action: DRAG END
+2026-12-03 21:31:42,037 | INFO | Action: DRAG START
+2026-12-03 21:31:42,132 | INFO | Action: DRAG END
+2026-12-03 21:31:43,943 | INFO | Action: DRAG START
+2026-12-03 21:31:44,040 | INFO | Action: DRAG END
+2026-12-03 21:31:47,585 | INFO | UI: Stop camera requested
+2026-12-03 21:31:48,056 | INFO | VisionWorker stopped and resources released
+2026-12-03 21:32:17,288 | INFO | UI: Application closing
+2026-12-03 21:45:12,050 | INFO | UI: Start camera requested
+2026-12-03 21:45:12,054 | INFO | Starting VisionWorker
+2026-12-03 21:45:15,246 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-03 21:45:15,268 | INFO | VisionWorker running
+2026-12-03 21:45:32,153 | INFO | Action: RIGHT CLICK
+2026-12-03 21:45:32,819 | INFO | Action: DRAG START
+2026-12-03 21:45:34,487 | INFO | Action: DRAG END
+2026-12-03 21:45:34,489 | INFO | Action: RIGHT CLICK
+2026-12-03 21:45:37,027 | INFO | Action: RIGHT CLICK
+2026-12-03 21:45:41,698 | INFO | Action: RIGHT CLICK
+2026-12-03 21:45:42,179 | INFO | Action: DRAG START
+2026-12-03 21:45:42,499 | INFO | Action: DRAG END
+2026-12-03 21:45:47,992 | INFO | Action: RIGHT CLICK
+2026-12-03 21:45:48,115 | INFO | Action: LEFT CLICK
+2026-12-03 21:45:51,860 | INFO | Action: LEFT CLICK
+2026-12-03 21:45:54,326 | INFO | Action: LEFT CLICK
+2026-12-03 21:45:55,396 | INFO | Action: LEFT CLICK
+2026-12-03 21:45:55,941 | INFO | Action: LEFT CLICK
+2026-12-03 21:45:57,139 | INFO | Action: LEFT CLICK
+2026-12-03 21:45:58,275 | INFO | Action: LEFT CLICK
+2026-12-03 21:45:59,412 | INFO | Action: LEFT CLICK
+2026-12-03 21:46:44,569 | INFO | UI: Stop camera requested
+2026-12-03 21:46:45,131 | INFO | VisionWorker stopped and resources released
+2026-12-03 21:47:55,210 | INFO | UI: Start camera requested
+2026-12-03 21:47:55,211 | INFO | Starting VisionWorker
+2026-12-03 21:47:58,000 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-03 21:47:58,008 | INFO | VisionWorker running
+2026-12-03 21:48:02,667 | INFO | Action: LEFT CLICK
+2026-12-03 21:48:03,947 | INFO | Action: LEFT CLICK
+2026-12-03 21:48:05,725 | INFO | Action: RIGHT CLICK
+2026-12-03 21:48:06,875 | INFO | Action: RIGHT CLICK
+2026-12-03 21:48:07,565 | INFO | Action: RIGHT CLICK
+2026-12-03 21:48:25,056 | INFO | Action: RIGHT CLICK
+2026-12-03 21:48:27,326 | INFO | Action: RIGHT CLICK
+2026-12-03 21:48:28,672 | INFO | Action: RIGHT CLICK
+2026-12-03 21:48:29,692 | INFO | Action: RIGHT CLICK
+2026-12-03 21:48:30,909 | INFO | Action: RIGHT CLICK
+2026-12-03 21:49:10,654 | INFO | Action: RIGHT CLICK
+2026-12-03 21:49:10,748 | INFO | Action: DRAG START
+2026-12-03 21:49:11,935 | INFO | Action: LEFT CLICK
+2026-12-03 21:49:12,029 | INFO | Action: DRAG START
+2026-12-03 21:49:12,667 | INFO | Action: DRAG END
+2026-12-03 21:49:12,669 | INFO | Action: RIGHT CLICK
+2026-12-03 21:49:13,019 | INFO | Action: DRAG START
+2026-12-03 21:49:13,582 | INFO | Action: DRAG END
+2026-12-03 21:49:13,584 | INFO | Action: RIGHT CLICK
+2026-12-03 21:49:14,587 | INFO | Action: DRAG START
+2026-12-03 21:50:01,203 | INFO | Action: RIGHT CLICK
+2026-12-03 21:50:01,293 | INFO | Action: DRAG START
+2026-12-03 21:50:01,533 | INFO | Action: DRAG START
+2026-12-03 21:50:02,126 | INFO | Action: DRAG END
+2026-12-03 21:50:02,127 | INFO | Action: RIGHT CLICK
+2026-12-03 21:50:02,542 | INFO | Action: DRAG START
+2026-12-03 21:50:03,631 | INFO | Action: DRAG END
+2026-12-03 21:50:15,988 | INFO | Action: RIGHT CLICK
+2026-12-03 21:50:16,847 | INFO | Action: RIGHT CLICK
+2026-12-03 21:50:17,601 | INFO | Action: DRAG START
+2026-12-03 21:50:19,038 | INFO | Action: DRAG END
+2026-12-03 21:50:19,470 | INFO | Action: DRAG START
+2026-12-03 21:50:20,753 | INFO | Action: DRAG END
+2026-12-03 21:50:20,990 | INFO | Action: DRAG START
+2026-12-03 21:50:27,294 | INFO | Action: DRAG END
+2026-12-03 21:50:27,396 | INFO | Action: DRAG START
+2026-12-03 21:53:47,778 | WARNING | Emergency stop activated (PyAutoGUI FailSafeException)
+2026-12-03 21:53:47,779 | WARNING | UI warning dialog: Emergency stop activated
+2026-12-03 21:53:48,233 | INFO | VisionWorker stopped and resources released
+2026-12-03 21:59:27,556 | INFO | UI: Application closing
+2026-12-04 07:59:10,061 | INFO | UI: Start camera requested
+2026-12-04 07:59:10,064 | INFO | Starting VisionWorker
+2026-12-04 07:59:12,998 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-04 07:59:13,042 | INFO | VisionWorker running
+2026-12-04 07:59:17,951 | INFO | Action: LEFT CLICK
+2026-12-04 07:59:32,742 | INFO | Action: LEFT CLICK
+2026-12-04 07:59:33,168 | INFO | Action: DRAG START
+2026-12-04 07:59:35,231 | INFO | Action: DRAG END
+2026-12-04 07:59:55,777 | INFO | UI: Stop camera requested
+2026-12-04 07:59:56,246 | INFO | VisionWorker stopped and resources released
+2026-12-04 08:00:10,537 | INFO | UI: Start camera requested
+2026-12-04 08:00:10,541 | INFO | Starting VisionWorker
+2026-12-04 08:00:13,370 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-04 08:00:13,377 | INFO | VisionWorker running
+2026-12-04 08:00:36,062 | INFO | Action: RIGHT CLICK
+2026-12-04 08:00:36,180 | INFO | Action: DRAG START
+2026-12-04 08:00:36,541 | INFO | Action: DRAG END
+2026-12-04 08:00:36,973 | INFO | Action: DRAG START
+2026-12-04 08:00:37,070 | INFO | Action: DRAG END
+2026-12-04 08:00:37,071 | INFO | Action: RIGHT CLICK
+2026-12-04 08:02:39,709 | INFO | UI: Stop camera requested
+2026-12-04 08:02:40,167 | INFO | VisionWorker stopped and resources released
+2026-12-15 21:07:12,069 | INFO | UI: Start camera requested
+2026-12-15 21:07:12,074 | INFO | Starting VisionWorker
+2026-12-15 21:07:16,809 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-15 21:07:16,850 | INFO | VisionWorker running
+2026-12-15 21:07:22,375 | INFO | Action: DRAG START
+2026-12-15 21:07:22,471 | INFO | Action: DRAG END
+2026-12-15 21:07:22,866 | INFO | Action: RIGHT CLICK
+2026-12-15 21:07:23,555 | INFO | Action: DRAG START
+2026-12-15 21:07:23,682 | INFO | Action: DRAG END
+2026-12-15 21:07:24,370 | INFO | Action: LEFT CLICK
+2026-12-15 21:07:27,144 | INFO | UI: Stop camera requested
+2026-12-15 21:07:27,735 | INFO | VisionWorker stopped and resources released
+2026-12-15 21:11:10,287 | INFO | UI: Start camera requested
+2026-12-15 21:11:10,289 | INFO | Starting VisionWorker
+2026-12-15 21:11:14,778 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-15 21:11:14,797 | INFO | VisionWorker running
+2026-12-15 21:11:28,351 | INFO | Action: DRAG START
+2026-12-15 21:11:29,100 | INFO | Action: DRAG END
+2026-12-15 21:11:29,418 | INFO | Action: RIGHT CLICK
+2026-12-15 21:11:32,094 | INFO | Action: LEFT CLICK
+2026-12-15 21:11:32,778 | INFO | Action: LEFT CLICK
+2026-12-15 21:11:33,836 | INFO | Action: LEFT CLICK
+2026-12-15 21:11:34,591 | INFO | Action: DOUBLE CLICK
+2026-12-15 21:11:36,934 | INFO | Action: LEFT CLICK
+2026-12-15 21:11:37,451 | INFO | Action: LEFT CLICK
+2026-12-15 21:11:38,251 | INFO | Action: LEFT CLICK
+2026-12-15 21:11:38,971 | INFO | Action: LEFT CLICK
+2026-12-15 21:11:39,626 | INFO | Action: LEFT CLICK
+2026-12-15 21:11:40,386 | INFO | Action: LEFT CLICK
+2026-12-15 21:11:43,261 | INFO | Action: LEFT CLICK
+2026-12-15 21:11:43,947 | INFO | Action: LEFT CLICK
+2026-12-15 21:11:44,802 | INFO | Action: LEFT CLICK
+2026-12-15 21:11:45,627 | INFO | Action: LEFT CLICK
+2026-12-15 21:11:56,691 | INFO | Action: LEFT CLICK
+2026-12-15 21:11:57,276 | INFO | Action: LEFT CLICK
+2026-12-15 21:11:58,767 | INFO | Action: LEFT CLICK
+2026-12-15 21:12:00,170 | INFO | Action: LEFT CLICK
+2026-12-15 21:12:01,663 | INFO | Action: LEFT CLICK
+2026-12-15 21:12:03,371 | INFO | Action: LEFT CLICK
+2026-12-15 21:12:04,188 | INFO | Action: LEFT CLICK
+2026-12-15 21:12:05,086 | INFO | Action: LEFT CLICK
+2026-12-15 21:12:05,675 | INFO | Action: LEFT CLICK
+2026-12-15 21:12:06,139 | INFO | Action: LEFT CLICK
+2026-12-15 21:12:07,260 | INFO | Action: LEFT CLICK
+2026-12-15 21:12:07,886 | INFO | Action: LEFT CLICK
+2026-12-15 21:12:09,324 | INFO | Action: LEFT CLICK
+2026-12-15 21:12:11,309 | INFO | Action: LEFT CLICK
+2026-12-15 21:12:12,028 | INFO | Action: LEFT CLICK
+2026-12-15 21:12:12,715 | INFO | Action: LEFT CLICK
+2026-12-15 21:12:19,371 | INFO | Action: LEFT CLICK
+2026-12-15 21:12:29,758 | INFO | UI: Stop camera requested
+2026-12-15 21:12:30,240 | INFO | VisionWorker stopped and resources released
+2026-12-15 21:13:39,465 | INFO | UI: Start camera requested
+2026-12-15 21:13:39,468 | INFO | Starting VisionWorker
+2026-12-15 21:13:44,221 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-15 21:13:44,239 | INFO | VisionWorker running
+2026-12-15 21:13:53,977 | INFO | Action: RIGHT CLICK
+2026-12-15 21:13:57,639 | INFO | Action: RIGHT CLICK
+2026-12-15 21:15:21,469 | INFO | Action: DRAG START
+2026-12-15 21:15:23,351 | INFO | Action: DRAG END
+2026-12-15 21:15:24,138 | INFO | Action: LEFT CLICK
+2026-12-15 21:15:24,664 | INFO | Action: DRAG START
+2026-12-15 21:15:25,690 | INFO | Action: DRAG END
+2026-12-15 21:15:25,787 | INFO | Action: DRAG START
+2026-12-15 21:15:27,064 | INFO | Action: DRAG END
+2026-12-15 21:15:27,160 | INFO | Action: DRAG START
+2026-12-15 21:15:27,334 | INFO | Action: DRAG END
+2026-12-15 21:15:27,853 | INFO | Action: LEFT CLICK
+2026-12-15 21:15:34,317 | INFO | Action: DRAG START
+2026-12-15 21:15:35,064 | INFO | Action: DRAG END
+2026-12-15 21:15:36,809 | INFO | Action: LEFT CLICK
+2026-12-15 21:15:37,832 | INFO | Action: LEFT CLICK
+2026-12-15 21:15:39,387 | INFO | Action: LEFT CLICK
+2026-12-15 21:15:39,546 | INFO | Action: DRAG START
+2026-12-15 21:15:41,065 | INFO | Action: DRAG END
+2026-12-15 21:15:42,872 | INFO | Action: DRAG START
+2026-12-15 21:15:43,561 | INFO | Action: DRAG END
+2026-12-15 21:15:43,901 | INFO | Action: LEFT CLICK
+2026-12-15 21:15:47,110 | INFO | Action: LEFT CLICK
+2026-12-15 21:15:49,727 | INFO | Action: DRAG START
+2026-12-15 21:15:50,121 | INFO | Action: DRAG END
+2026-12-15 21:15:50,776 | INFO | Action: LEFT CLICK
+2026-12-15 21:15:51,336 | INFO | Action: LEFT CLICK
+2026-12-15 21:15:51,402 | INFO | Action: DRAG START
+2026-12-15 21:15:51,864 | INFO | Action: DRAG END
+2026-12-15 21:15:53,116 | INFO | Action: LEFT CLICK
+2026-12-15 21:15:54,234 | INFO | Action: DRAG START
+2026-12-15 21:15:54,730 | INFO | Action: DRAG END
+2026-12-15 21:15:54,825 | INFO | Action: DRAG START
+2026-12-15 21:15:56,571 | INFO | Action: DRAG END
+2026-12-15 21:15:56,938 | INFO | Action: DRAG START
+2026-12-15 21:16:00,425 | INFO | Action: DRAG END
+2026-12-15 21:16:02,144 | INFO | Action: LEFT CLICK
+2026-12-15 21:16:02,174 | INFO | Action: DRAG START
+2026-12-15 21:16:02,520 | INFO | Action: DRAG END
+2026-12-15 21:16:02,522 | INFO | Action: RIGHT CLICK
+2026-12-15 21:16:05,226 | INFO | Action: LEFT CLICK
+2026-12-15 21:16:05,466 | INFO | Action: DRAG START
+2026-12-15 21:16:05,786 | INFO | Action: DRAG END
+2026-12-15 21:16:06,908 | INFO | Action: LEFT CLICK
+2026-12-15 21:16:06,939 | INFO | Action: DRAG START
+2026-12-15 21:16:09,606 | INFO | Action: DRAG END
+2026-12-15 21:16:14,561 | INFO | Action: LEFT CLICK
+2026-12-15 21:16:15,707 | INFO | Action: LEFT CLICK
+2026-12-15 21:16:16,492 | INFO | Action: DRAG START
+2026-12-15 21:16:16,826 | INFO | Action: DRAG END
+2026-12-15 21:16:17,243 | INFO | Action: LEFT CLICK
+2026-12-15 21:16:20,875 | INFO | Action: DRAG START
+2026-12-15 21:16:21,626 | INFO | Action: DRAG END
+2026-12-15 21:16:22,845 | INFO | Action: LEFT CLICK
+2026-12-15 21:16:23,707 | INFO | Action: DRAG START
+2026-12-15 21:16:23,931 | INFO | Action: DRAG END
+2026-12-15 21:16:24,589 | INFO | Action: LEFT CLICK
+2026-12-15 21:16:24,620 | INFO | Action: DRAG START
+2026-12-15 21:16:28,500 | INFO | Action: DRAG END
+2026-12-15 21:16:31,963 | INFO | Action: DRAG START
+2026-12-15 21:16:34,566 | INFO | Action: DRAG END
+2026-12-15 21:18:44,118 | INFO | Action: RIGHT CLICK
+2026-12-15 21:18:44,214 | INFO | Action: DRAG START
+2026-12-15 21:19:18,756 | INFO | Action: DRAG START
+2026-12-15 21:19:19,345 | INFO | Action: DRAG END
+2026-12-15 21:20:13,187 | INFO | Action: RIGHT CLICK
+2026-12-15 21:20:13,313 | INFO | Action: DRAG START
+2026-12-15 21:20:13,471 | INFO | Action: DRAG END
+2026-12-15 21:20:40,961 | INFO | Action: RIGHT CLICK
+2026-12-15 21:20:45,550 | INFO | Action: LEFT CLICK
+2026-12-15 21:20:47,405 | INFO | Action: LEFT CLICK
+2026-12-15 21:20:48,056 | INFO | Action: LEFT CLICK
+2026-12-15 21:20:51,195 | INFO | Action: DRAG START
+2026-12-15 21:20:51,383 | INFO | Action: DRAG END
+2026-12-15 21:20:52,578 | INFO | Action: RIGHT CLICK
+2026-12-15 21:20:53,724 | INFO | Action: LEFT CLICK
+2026-12-15 21:20:54,188 | INFO | Action: RIGHT CLICK
+2026-12-15 21:20:56,216 | INFO | Action: LEFT CLICK
+2026-12-15 21:20:56,675 | INFO | Action: RIGHT CLICK
+2026-12-15 21:20:57,320 | INFO | Action: LEFT CLICK
+2026-12-15 21:21:03,784 | INFO | Action: LEFT CLICK
+2026-12-15 21:21:06,590 | INFO | Action: LEFT CLICK
+2026-12-15 21:21:08,512 | INFO | Action: LEFT CLICK
+2026-12-15 21:21:22,197 | INFO | Action: RIGHT CLICK
+2026-12-15 21:21:22,343 | INFO | Action: LEFT CLICK
+2026-12-15 21:21:24,382 | INFO | Action: LEFT CLICK
+2026-12-15 21:21:27,482 | INFO | Action: RIGHT CLICK
+2026-12-15 21:21:27,627 | INFO | Action: LEFT CLICK
+2026-12-15 21:21:33,220 | INFO | Action: LEFT CLICK
+2026-12-15 21:21:33,267 | INFO | Action: RIGHT CLICK
+2026-12-15 21:21:34,100 | INFO | Action: DRAG START
+2026-12-15 21:21:34,538 | INFO | Action: DRAG END
+2026-12-15 21:21:34,539 | INFO | Action: RIGHT CLICK
+2026-12-15 21:21:35,079 | INFO | Action: DRAG START
+2026-12-15 21:21:35,445 | INFO | Action: DRAG END
+2026-12-15 21:21:35,452 | INFO | Action: RIGHT CLICK
+2026-12-15 21:21:36,806 | INFO | Action: DRAG START
+2026-12-15 21:21:38,681 | INFO | Action: DRAG END
+2026-12-15 21:21:39,171 | INFO | Action: LEFT CLICK
+2026-12-15 21:21:40,808 | INFO | Action: LEFT CLICK
+2026-12-15 21:22:13,649 | INFO | Action: LEFT CLICK
+2026-12-15 21:22:49,404 | INFO | Action: LEFT CLICK
+2026-12-15 21:22:50,135 | INFO | Action: RIGHT CLICK
+2026-12-15 21:22:58,323 | INFO | Action: LEFT CLICK
+2026-12-15 21:22:58,386 | INFO | Action: RIGHT CLICK
+2026-12-15 21:22:58,461 | INFO | Action: DRAG START
+2026-12-15 21:22:58,872 | INFO | Action: DRAG END
+2026-12-15 21:28:04,946 | INFO | Action: LEFT CLICK
+2026-12-15 21:28:06,267 | INFO | Action: LEFT CLICK
+2026-12-15 21:28:08,478 | INFO | Action: LEFT CLICK
+2026-12-15 21:28:43,783 | INFO | Action: RIGHT CLICK
+2026-12-15 21:28:44,602 | INFO | Action: LEFT CLICK
+2026-12-15 21:28:47,320 | INFO | Action: DRAG START
+2026-12-15 21:29:33,992 | INFO | Action: RIGHT CLICK
+2026-12-15 21:30:25,294 | INFO | Action: RIGHT CLICK
+2026-12-15 21:30:30,355 | INFO | Action: DRAG START
+2026-12-15 21:30:30,539 | INFO | Action: DRAG END
+2026-12-15 21:30:30,556 | INFO | Action: RIGHT CLICK
+2026-12-15 21:30:54,973 | INFO | Action: DRAG START
+2026-12-15 21:30:55,058 | INFO | Action: DRAG END
+2026-12-15 21:30:58,439 | INFO | Action: DOUBLE CLICK
+2026-12-15 21:31:02,205 | INFO | Action: RIGHT CLICK
+2026-12-15 21:31:04,529 | INFO | Action: LEFT CLICK
+2026-12-15 21:31:27,953 | INFO | Action: DRAG START
+2026-12-15 21:34:42,274 | INFO | UI: Application closing
+2026-12-15 21:34:42,957 | INFO | VisionWorker stopped and resources released
+2026-12-16 22:30:45,476 | INFO | UI: Start camera requested
+2026-12-16 22:30:45,481 | INFO | Starting VisionWorker
+2026-12-16 22:30:50,188 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-16 22:30:50,254 | INFO | VisionWorker running
+2026-12-16 22:30:50,508 | ERROR | VisionWorker error: draw_hud() takes 1 positional argument but 6 were given
+Traceback (most recent call last):
+  File "d:\virtual_mouse_gui\vision_worker.py", line 79, in run
+    frame = draw_hud(
+            ^^^^^^^^^
+TypeError: draw_hud() takes 1 positional argument but 6 were given
+2026-12-16 22:30:50,511 | ERROR | UI error dialog: draw_hud() takes 1 positional argument but 6 were given
+2026-12-16 22:30:51,285 | INFO | VisionWorker stopped and resources released
+2026-12-16 22:30:59,589 | INFO | UI: Start camera requested
+2026-12-16 22:30:59,592 | INFO | Starting VisionWorker
+2026-12-16 22:31:02,966 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-16 22:31:02,982 | INFO | VisionWorker running
+2026-12-16 22:31:03,272 | ERROR | VisionWorker error: draw_hud() takes 1 positional argument but 6 were given
+Traceback (most recent call last):
+  File "d:\virtual_mouse_gui\vision_worker.py", line 79, in run
+    frame = draw_hud(
+            ^^^^^^^^^
+TypeError: draw_hud() takes 1 positional argument but 6 were given
+2026-12-16 22:31:03,274 | ERROR | UI error dialog: draw_hud() takes 1 positional argument but 6 were given
+2026-12-16 22:31:04,005 | INFO | VisionWorker stopped and resources released
+2026-12-16 22:31:18,932 | INFO | UI: Application closing
+2026-12-16 22:32:45,070 | INFO | UI: Start camera requested
+2026-12-16 22:32:45,074 | INFO | Starting VisionWorker
+2026-12-16 22:32:49,475 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-16 22:32:49,489 | INFO | VisionWorker running
+2026-12-16 22:32:49,815 | ERROR | VisionWorker error: draw_hud() takes 1 positional argument but 6 were given
+Traceback (most recent call last):
+  File "d:\virtual_mouse_gui\vision_worker.py", line 79, in run
+    frame = draw_hud(
+            ^^^^^^^^^
+TypeError: draw_hud() takes 1 positional argument but 6 were given
+2026-12-16 22:32:49,817 | ERROR | UI error dialog: draw_hud() takes 1 positional argument but 6 were given
+2026-12-16 22:32:50,465 | INFO | VisionWorker stopped and resources released
+2026-12-16 22:32:54,093 | INFO | UI: Application closing
+2026-12-16 22:33:43,029 | INFO | UI: Start camera requested
+2026-12-16 22:33:43,032 | INFO | Starting VisionWorker
+2026-12-16 22:33:46,926 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-16 22:33:46,944 | INFO | VisionWorker running
+2026-12-16 22:34:41,213 | INFO | Action: DRAG START
+2026-12-16 22:34:44,891 | INFO | Action: DRAG END
+2026-12-16 22:34:47,002 | INFO | Action: LEFT CLICK
+2026-12-16 22:34:47,420 | INFO | Action: RIGHT CLICK
+2026-12-16 22:34:47,979 | INFO | Action: DRAG START
+2026-12-16 22:34:48,586 | INFO | Action: DRAG END
+2026-12-16 22:34:52,105 | INFO | Action: DRAG START
+2026-12-16 22:35:00,014 | INFO | Action: DRAG START
+2026-12-16 22:35:06,028 | INFO | Action: DRAG START
+2026-12-16 22:35:08,343 | INFO | Action: LEFT CLICK
+2026-12-16 22:35:09,420 | INFO | Action: RIGHT CLICK
+2026-12-16 22:35:21,974 | INFO | UI: Application closing
+2026-12-16 22:35:22,472 | INFO | VisionWorker stopped and resources released
+2026-12-16 22:36:46,438 | INFO | UI: Start camera requested
+2026-12-16 22:36:46,441 | INFO | Starting VisionWorker
+2026-12-16 22:36:50,497 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-16 22:36:50,514 | INFO | VisionWorker running
+2026-12-16 22:36:56,448 | INFO | UI: Application closing
+2026-12-16 22:36:57,162 | INFO | VisionWorker stopped and resources released
+2026-12-16 22:37:57,768 | INFO | UI: Start camera requested
+2026-12-16 22:37:57,771 | INFO | Starting VisionWorker
+2026-12-16 22:38:02,281 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-16 22:38:02,303 | INFO | VisionWorker running
+2026-12-16 22:38:07,338 | INFO | UI: Stop camera requested
+2026-12-16 22:38:08,036 | INFO | VisionWorker stopped and resources released
+2026-12-16 22:38:34,180 | INFO | UI: Start camera requested
+2026-12-16 22:38:34,182 | INFO | Starting VisionWorker
+2026-12-16 22:38:37,858 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-16 22:38:37,876 | INFO | VisionWorker running
+2026-12-16 22:38:41,177 | INFO | UI: Stop camera requested
+2026-12-16 22:38:41,928 | INFO | VisionWorker stopped and resources released
+2026-12-16 22:38:42,880 | INFO | UI: Start camera requested
+2026-12-16 22:38:42,882 | INFO | Starting VisionWorker
+2026-12-16 22:38:46,784 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-16 22:38:46,799 | INFO | VisionWorker running
+2026-12-16 22:38:48,342 | INFO | UI: Application closing
+2026-12-16 22:38:48,924 | INFO | VisionWorker stopped and resources released
+2026-12-16 22:39:04,216 | INFO | UI: Start camera requested
+2026-12-16 22:39:04,219 | INFO | Starting VisionWorker
+2026-12-16 22:39:08,237 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-16 22:39:08,252 | INFO | VisionWorker running
+2026-12-16 22:39:09,024 | ERROR | VisionWorker error: OpenCV(4.11.0) :-1: error: (-5:Bad argument) in function 'putText'
+> Overload resolution failed:
+>  - Argument 'thickness' is required to be an integer
+>  - Argument 'thickness' is required to be an integer
+Traceback (most recent call last):
+  File "d:\virtual_mouse_gui\vision_worker.py", line 76, in run
+    frame = draw_hud(frame)
+            ^^^^^^^^^^^^^^^
+  File "d:\virtual_mouse_gui\ui.py", line 16, in draw_hud
+    cv2.putText(
+cv2.error: OpenCV(4.11.0) :-1: error: (-5:Bad argument) in function 'putText'
+> Overload resolution failed:
+>  - Argument 'thickness' is required to be an integer
+>  - Argument 'thickness' is required to be an integer
+
+2026-12-16 22:39:09,029 | ERROR | UI error dialog: OpenCV(4.11.0) :-1: error: (-5:Bad argument) in function 'putText'
+> Overload resolution failed:
+>  - Argument 'thickness' is required to be an integer
+>  - Argument 'thickness' is required to be an integer
+
+2026-12-16 22:39:09,522 | INFO | VisionWorker stopped and resources released
+2026-12-16 22:39:54,494 | INFO | UI: Start camera requested
+2026-12-16 22:39:54,498 | INFO | Starting VisionWorker
+2026-12-16 22:39:58,299 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-16 22:39:58,314 | INFO | VisionWorker running
+2026-12-16 22:39:58,492 | ERROR | VisionWorker error: OpenCV(4.11.0) :-1: error: (-5:Bad argument) in function 'putText'
+> Overload resolution failed:
+>  - Argument 'thickness' is required to be an integer
+>  - Argument 'thickness' is required to be an integer
+Traceback (most recent call last):
+  File "d:\virtual_mouse_gui\vision_worker.py", line 76, in run
+    frame = draw_hud(frame)
+            ^^^^^^^^^^^^^^^
+  File "d:\virtual_mouse_gui\ui.py", line 16, in draw_hud
+    cv2.putText(
+cv2.error: OpenCV(4.11.0) :-1: error: (-5:Bad argument) in function 'putText'
+> Overload resolution failed:
+>  - Argument 'thickness' is required to be an integer
+>  - Argument 'thickness' is required to be an integer
+
+2026-12-16 22:39:58,494 | ERROR | UI error dialog: OpenCV(4.11.0) :-1: error: (-5:Bad argument) in function 'putText'
+> Overload resolution failed:
+>  - Argument 'thickness' is required to be an integer
+>  - Argument 'thickness' is required to be an integer
+
+2026-12-16 22:39:58,953 | INFO | VisionWorker stopped and resources released
+2026-12-16 22:40:23,901 | INFO | UI: Start camera requested
+2026-12-16 22:40:23,904 | INFO | Starting VisionWorker
+2026-12-16 22:40:28,009 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-16 22:40:28,024 | INFO | VisionWorker running
+2026-12-16 22:40:28,176 | ERROR | VisionWorker error: OpenCV(4.11.0) :-1: error: (-5:Bad argument) in function 'putText'
+> Overload resolution failed:
+>  - Argument 'thickness' is required to be an integer
+>  - Argument 'thickness' is required to be an integer
+Traceback (most recent call last):
+  File "d:\virtual_mouse_gui\vision_worker.py", line 76, in run
+    frame = draw_hud(frame)
+            ^^^^^^^^^^^^^^^
+  File "d:\virtual_mouse_gui\ui.py", line 16, in draw_hud
+    cv2.putText(
+cv2.error: OpenCV(4.11.0) :-1: error: (-5:Bad argument) in function 'putText'
+> Overload resolution failed:
+>  - Argument 'thickness' is required to be an integer
+>  - Argument 'thickness' is required to be an integer
+
+2026-12-16 22:40:28,178 | ERROR | UI error dialog: OpenCV(4.11.0) :-1: error: (-5:Bad argument) in function 'putText'
+> Overload resolution failed:
+>  - Argument 'thickness' is required to be an integer
+>  - Argument 'thickness' is required to be an integer
+
+2026-12-16 22:40:28,633 | INFO | VisionWorker stopped and resources released
+2026-12-16 22:40:31,986 | INFO | UI: Application closing
+2026-12-16 22:40:40,709 | INFO | UI: Start camera requested
+2026-12-16 22:40:40,713 | INFO | Starting VisionWorker
+2026-12-16 22:40:44,676 | INFO | Camera opened (index=0, 640x480@30fps)
+2026-12-16 22:40:44,692 | INFO | VisionWorker running
+2026-12-16 22:40:50,148 | INFO | Action: RIGHT CLICK
+2026-12-16 22:40:50,370 | INFO | Action: LEFT CLICK
+2026-12-16 22:40:55,537 | INFO | UI: Application closing
+2026-12-16 22:40:56,042 | INFO | VisionWorker stopped and resources released
+2026-12-16 23:42:34,362 | INFO | UI: Application closing
